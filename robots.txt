@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://narenkaarthik.github.io/sitemap.xml
+Sitemap: https://narenkaarthik.github.io/portfolio/sitemap.xml
